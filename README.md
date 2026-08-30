@@ -1,22 +1,15 @@
-# Omarchy Aura Theme
+# Aura
 
-This is the Aura theme for [Omarchy.org](https://omarchy.org), providing a visually appealing configuration set for your Linux desktop environment.
+A pastel dark theme for [Omarchy Quattro](https://github.com/omacom/omarchy).
 
-<p align="center">
-  <img src="theme.png" alt="Aura Theme Preview">
-</p>
+![Aura preview](preview.png)
 
-<p align="center">
-  <img src="neofetch.png" alt="Neofetch Preview">
-</p>
-
-## Installation
-
-To install this theme, simply use the `omarchy-theme-install` command:
+## Install
 
 ```bash
-omarchy-theme-install https://github.com/bjarneo/omarchy-aura-theme
+omarchy theme install https://github.com/bjarneo/omarchy-aura-theme
 ```
 
-## X.com
-[iamdothash](https://x.com/iamdothash)
+## Optional Neovim Theme
+
+`neovim.lua` configures Tokyo Night Moon for manual use. Omarchy does not install Lua from third-party themes.
